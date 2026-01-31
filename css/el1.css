@@ -1,0 +1,230 @@
+#e1 {
+  position: absolute;
+  width: 4vw;
+  height: 4vw;
+  animation: move-left1 6s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left1 {
+100% {
+   right:  40%;
+   top:99%;
+      } 
+0%{
+   right: 40% ;
+   top:0%;
+}
+}
+
+#e2 {
+  position: absolute;
+  width: 5vw;
+  height: 5vw;
+  animation: move-left2 8s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left2 {
+0% {
+   right: 12%;
+   top:99%;
+      } 
+100%{
+   right: 12% ;
+   top:0%;
+}
+}
+
+#e3 {
+  position: absolute;
+  width: 5vw;
+  height: 5vw;
+  animation: move-left3 5s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left3 {
+100% {
+   right:  25%;
+   top:99%;
+      } 
+0%{
+   right: 25% ;
+   top:0%;
+}
+}
+
+#e4 {
+  position: absolute;
+  width: 4vw;
+  height: 4vw;
+  animation: move-left4 9s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left4 {
+0% {
+   right: 85%;
+   top:99%;
+      } 
+100%{
+   right: 85% ;
+   top:0%;
+}
+}
+
+#e5 {
+  position: absolute;
+  width: 4vw;
+  height: 4vw;
+  animation: move-left5 5s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left5 {
+100% {
+   right:  60%;
+   top:99%;
+      } 
+0%{
+   right: 60% ;
+   top:0%;
+}
+}
+
+#e6 {
+  position: absolute;
+  width: 6vw;
+  height: 6vw;
+  animation: move-left6 6s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left6 {
+0% {
+   right: 72%;
+   top:99%;
+      } 
+100%{
+   right:72% ;
+   top:0%;
+}
+}
+
+#e7 {
+  position: absolute;
+  width: 5vw;
+  height: 5vw;
+  animation: move-left7 9s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left7 {
+0% {
+   right: 0%;
+   top:20%;
+      } 
+100%{
+   right:99% ;
+   top:20%;
+}
+}
+
+#e8 {
+  position: absolute;
+  width: 4vw;
+  height: 4vw;
+  animation: move-left8 7s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left8 {
+100% {
+   right: 0%;
+   top:8%;
+      } 
+0%{
+   right:99% ;
+   top:8%;
+}
+} 
+
+#e9 {
+  position: absolute;
+  width: 6vw;
+  height: 6vw;
+  animation: move-left9 8.5s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left9 {
+0% {
+   right: 0%;
+   top:70%;
+      } 
+100%{
+   right:99% ;
+   top:70%;
+}
+}
+
+#e10 {
+  position: absolute;
+  width: 5vw;
+  height: 5vw;
+  animation: move-left10 10s linear infinite;
+  z-index: -1;
+}
+
+@keyframes move-left10 {
+100% {
+   right: 0%;
+   top:90%;
+      } 
+0%{
+   right:99% ;
+   top:90%;
+}
+}
+
+.iname{
+  margin-left: 36vw;
+  margin-top: 10vh;
+  height: 12vh;
+  width: 20vw;
+  font-size: 6vh;
+  text-align: center;
+  box-shadow: 35px 35px 35px rgba(0, 0, 0, 0.5);
+  background-color: rgba(186, 186, 197, 0.567); 
+  border-radius: 10vh; 
+  filter: blur(0.1vh);
+}
+
+.btn {
+  color: black;
+  font-size: 2.3vh;
+  background: rgba(255, 255, 255, 0.356);
+  -webkit-transition: none;
+  -moz-transition: none;
+  transition: none;
+  border: 4px solid #62757f;
+  text-align: center;
+  margin-top: 5vh;
+  margin-left: 44vw;
+  height: 5.5vh;
+  width: 5.5vw;
+}
+
+.btn:hover {
+  background: transparent;
+}
+
+.btn1 {
+  border-radius: 1.5vw;
+  border: 4px double #d824e2;
+}
+
+.btn1:hover {
+ color: white;
+}

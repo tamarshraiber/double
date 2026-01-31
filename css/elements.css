@@ -1,0 +1,181 @@
+#e1 {
+    position: absolute;
+    width: 4vw;
+    height: 4vw;
+    animation: move-right1 10s linear infinite;
+    z-index: -1;
+
+  }
+
+  @keyframes move-right1 {
+    0% {
+        right: 99%;
+        top:90%;
+    }
+  100%{
+    right:0%;
+    top:0%;
+  }
+  }
+
+  #e2 {
+    position: absolute;
+    width: 4vw;
+    height: 4vw;
+    animation: move-left2 6s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-left2 {
+ 0% {
+     right:  0%;
+     top:85%;
+        } 
+ 100%{
+     right: 99% ;
+     top:20%;
+  }
+  }
+
+  #e3 {
+    position: absolute;
+    width: 4vw;
+    height: 4vw;
+    animation: move-left3 8s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-left3 {
+ 0% {
+     right:  0%;
+     top:50%;
+        } 
+ 100%{
+     right: 99% ;
+     top:50%;
+  }
+  }
+
+  #e4 {
+    position: absolute;
+    width: 4vw;
+    height: 4vw;
+    animation: move-left4 6s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-left4 {
+ 0% {
+     right:  40%;
+     top:99%;
+        } 
+ 100%{
+     right: 40% ;
+     top:0%;
+  }
+  }
+
+  #e5 {
+    position: absolute;
+    width: 4vw;
+    height: 4vw;
+    animation: move-left5 6s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-left5 {
+ 100% {
+     right:  70%;
+     top:99%;
+        } 
+ 0%{
+     right: 70% ;
+     top:0%;
+  }
+  }
+
+  #e6 {
+    position: absolute;
+    width: 5vw;
+    height: 5vw;
+    animation: move-right6 6s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-right6 {
+ 100% {
+     right:  99%;
+     top:10%;
+        } 
+ 0%{
+     right: 0% ;
+     top:10%;
+  }
+  }
+
+  #e7 {
+    position: absolute;
+    width: 5vw;
+    height: 5vw;
+    animation: move-left7 8s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-left7 {
+ 0% {
+     right: 99%;
+     top:70%;
+        } 
+ 100%{
+     right: 0% ;
+     top:80%;
+  }
+  }
+
+  #e8 {
+    position: absolute;
+    width: 4vw;
+    height: 4vw;
+    animation: move-left8 6s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-left8 {
+ 100% {
+     left:  40%;
+     top:99%;
+        } 
+ 0%{
+     left: 70% ;
+     top:0%;
+  }
+  }
+
+  #e6 {
+    position: absolute;
+    width: 5vw;
+    height: 5vw;
+    animation: move-right6 6s linear infinite;
+    z-index: -1;
+
+  }
+
+ @keyframes move-right6 {
+ 100% {
+     right:  99%;
+     top:10%;
+        } 
+ 0%{
+     right: 0% ;
+     top:10%;
+  }
+  }
+
+  
